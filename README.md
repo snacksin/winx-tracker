@@ -19,6 +19,7 @@ Live at **https://winx-tracker.vercel.app/**
 | `index.html` | The whole app: page, styles, code and the card list. |
 | `img/` | Card art as small WebP files. Shared cards have one file (e.g. `tr-001.webp`); edition-only cards start with `m-` (Magic), `d-` (Daily) or `c-` (Costume Party Mini). Images load lazily as you scroll. |
 | `og-cover.svg` / `og-cover.png` | The share image for links on social media (1200×630). Edit the SVG, then re-render the PNG. |
+| `favicon.svg`, `favicon-48.png`, `apple-touch-icon.png` | The fairy wings tab icon, a PNG fallback, and the phone home screen version. |
 | `robots.txt`, `sitemap.xml` | For search engines. Update the sitemap's `lastmod` when the page changes. |
 | `vercel.json` | Cache and security headers. |
 

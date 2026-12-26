@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Fairy wings. Re-render favicon-48.png and apple-touch-icon.png after editing. -->
+  <defs>
+    <linearGradient id="u" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff4fa8"/><stop offset="1" stop-color="#a874ff"/></linearGradient>
+    <linearGradient id="l" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8cc6"/><stop offset="1" stop-color="#45b0f5"/></linearGradient>
+    <g id="w" stroke="#7a35ad" stroke-width="2" stroke-linejoin="round">
+      <path fill="url(#l)" d="M27 39C18 38 11 43 10 50c-1 7 3 11 6 10 6-2 10-11 11-21z"/>
+      <path fill="url(#u)" d="M28 39C28 22 19 7 3 3c-1 6 0 10 3 14-2 0-3 0-4 1 1 5 4 8 8 11-1 1-2 1-3 2 5 6 12 9 21 8z"/>
+      <path fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" d="M23 32C20 24 15 16 9 10"/>
+    </g>
+  </defs>
+  <use href="#w"/>
+  <use href="#w" transform="matrix(-1 0 0 1 64 0)"/>
+</svg>
