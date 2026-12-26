@@ -6,7 +6,9 @@ A free, fan-made collection tracker and checklist for the Kayou *Winx Club: Fair
 - **Daily Edition** — 94 cards, 9 rarities
 - **Costume Party Edition (Mini)** — 45 mini cards, 8 rarities, all its own cards
 - 62 cards are the same in Magic and Daily, so there are 200 different cards in total (155 Fairy Diary + 45 Mini)
-- PR box-topper cards, one free per box: 1 in Magic (PR-004), 3 in Daily (PR-001 to 003). They can be tracked but don't count toward the 123 / 94 or the progress bar
+- PR box-topper cards, one free per box: 1 in Magic (PR-004), 3 in Daily (PR-001 to 003), 3 in Mini (PR-001 to 003)
+- Midnight Sun PR cards (Zara Larsson × Winx Club collector boxes, January 20, 2027), random in boxes: 3 in Magic (WFD02-PR-002, 003, 005), 1 in Daily (006), 1 in Mini (004)
+- PR cards can be tracked but don't count toward the 123 / 94 / 45 or the progress bar
 
 Live at **https://winx-tracker.vercel.app/**
 
