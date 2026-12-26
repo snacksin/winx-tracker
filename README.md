@@ -1,10 +1,11 @@
 # Winx Club — Card Tracker
 
-A free, fan-made collection tracker and checklist for the Kayou *Winx Club: Fairy Diary* collectible cards, Series 1:
+A free, fan-made collection tracker and checklist for the Kayou *Winx Club: Fairy Diary* collectible cards and *Costume Party* mini cards, Series 1:
 
 - **Magic Edition** — 123 cards, 14 rarities
 - **Daily Edition** — 94 cards, 9 rarities
-- 62 cards are the same in both editions, so there are 155 different cards in total
+- **Costume Party Edition (Mini)** — 45 mini cards, 8 rarities, all its own cards
+- 62 cards are the same in Magic and Daily, so there are 200 different cards in total (155 Fairy Diary + 45 Mini)
 - PR box-topper cards, one free per box: 1 in Magic (PR-004), 3 in Daily (PR-001 to 003). They can be tracked but don't count toward the 123 / 94 or the progress bar
 
 Live at **https://winx-tracker.vercel.app/**
@@ -14,7 +15,7 @@ Live at **https://winx-tracker.vercel.app/**
 | File | What it is |
 |------|------------|
 | `index.html` | The whole app: page, styles, code and the card list. |
-| `img/` | Card art as small WebP files. Shared cards have one file (e.g. `tr-001.webp`); edition-only cards start with `m-` (Magic) or `d-` (Daily). Images load lazily as you scroll. |
+| `img/` | Card art as small WebP files. Shared cards have one file (e.g. `tr-001.webp`); edition-only cards start with `m-` (Magic), `d-` (Daily) or `c-` (Costume Party Mini). Images load lazily as you scroll. |
 | `og-cover.svg` / `og-cover.png` | The share image for links on social media (1200×630). Edit the SVG, then re-render the PNG. |
 | `robots.txt`, `sitemap.xml` | For search engines. Update the sitemap's `lastmod` when the page changes. |
 | `vercel.json` | Cache and security headers. |

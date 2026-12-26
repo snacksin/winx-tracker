@@ -17,10 +17,10 @@
   <rect width="1200" height="630" fill="url(#sky)"/>
   <rect width="1200" height="10" fill="url(#bar)"/>
   <g font-family="Arial Rounded MT Bold, Helvetica Neue, Arial, sans-serif" text-anchor="middle">
-    <text x="600" y="150" font-size="28" font-weight="700" letter-spacing="8" fill="#b0157a">KAYOU · FAIRY DIARY · SERIES 01</text>
+    <text x="600" y="150" font-size="28" font-weight="700" letter-spacing="8" fill="#b0157a">KAYOU · SERIES 01</text>
     <text x="600" y="290" font-size="128" font-weight="700" fill="url(#title)">Winx Club</text>
     <text x="600" y="365" font-size="50" font-weight="700" fill="#3b2350">Card Collection Tracker</text>
-    <text x="600" y="455" font-size="30" font-weight="700" letter-spacing="4" fill="#6a5784">MAGIC  ·  DAILY  ·  155 CARDS</text>
+    <text x="600" y="455" font-size="30" font-weight="700" letter-spacing="4" fill="#6a5784">MAGIC  ·  DAILY  ·  MINI  ·  200 CARDS</text>
     <text x="600" y="545" font-size="27" font-weight="700" fill="#b0157a">winx-tracker.vercel.app</text>
   </g>
   <g fill="#ffb3d9">
